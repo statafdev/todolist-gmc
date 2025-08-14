@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  margin-bottom: 5px;
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input {
+  padding: 0.5rem 1rem;
+  font-size: large;
+  width: 30rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: large;
+}
+
+.tasks-list {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+}
+
+.tasks {
+  margin: 1rem;
+  min-height: 20rem;
+  border: 2px #e0e0e0 solid;
+}
